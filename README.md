@@ -1,4 +1,4 @@
-## Profissional de tecnologia da informação e entusiasta.
+## Profissional a 10 anos e entusiasta de tecnologia da informação.
 
 **Linux | Infraestrutura | Rede | Cloud | Automação | Observabilidade | Cibersegurança**
 
