@@ -1,6 +1,6 @@
 ## Profissional com 10 anos de experiência e entusiasta de tecnologia da informação.
 
-**Linux | Infraestrutura | Rede | Cloud | Automação | Observabilidade | Cibersegurança**
+**IAM | IGA | PAM | Linux | Infraestrutura | Rede | Cloud | Automação | Observabilidade | Cibersegurança**
 
  
 Brasil · [fernandotechspace.com.br](https://www.fernandotechspace.com.br) · [LinkedIn](https://www.linkedin.com/in/fernando-henrique-almeida-machado)
@@ -9,6 +9,8 @@ Brasil · [fernandotechspace.com.br](https://www.fernandotechspace.com.br) · [L
  
 ## Stacks
 **Implantação de soluções IGA(Governança e Administração de Identidade):** Gestão de identidades e acessos, gestão do ciclo de vida de identidades (Joiner, Mover, Leaver, JML), provisionamento automatizado, workflows de aprovação, revisão de acesso, campanha de recertificação, segregação de função, com integração ao Active Directory, Microsoft Entra ID, Microsoft 365, Google Workspace, APIs, sistemas de RH e outras aplicações corporativas, apoiando a governança, a rastreabilidade e a auditoria de acessos. SoD e RBAC.
+
+**IAM:** AM, IGA, PAM, SSO (SAML e OIDC), MFA, RBAC, ciclo de vida de identidades (JML), revisão de acessos, menor privilégio, Active Directory, GPO, Entra ID.
  
 **Cloud & Virtualização:** AWS, Azure, VMware vSphere, Hyper-V, KVM
  
@@ -30,9 +32,8 @@ Brasil · [fernandotechspace.com.br](https://www.fernandotechspace.com.br) · [L
  
 **ITSM:** ITIL v4, Incident Management, Major Incident Management, Change Management (GMUD)
  
-**Soluções ManageEngine:** IAM, IGA, PAM, UEM.
+**Soluções ManageEngine:** IAM, IGA, PAM, ITSM, UEM.
 
-**IAM:** AM, IGA, PAM, SSO (SAML e OIDC), MFA, RBAC, ciclo de vida de identidades (JML), revisão de acessos, menor privilégio, Active Directory, GPO, Entra ID, ISO 27001, LGPD
 
  
 ## Conteúdo técnico
