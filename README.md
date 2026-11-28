@@ -8,6 +8,7 @@ Brasil · [fernandotechspace.com.br](https://www.fernandotechspace.com.br) · [L
 ---
  
 ## Stacks
+**Implantação de soluções IGA(Governança e Administração de Identidade):** Gestão de identidades e acessos, gestão do ciclo de vida de identidades (Joiner, Mover, Leaver — JML), provisionamento automatizado, workflows de aprovação, revisão de acesso, campanha de recertificação, segregação de função, com integração ao Active Directory, Microsoft Entra ID, Microsoft 365, Google Workspace, APIs, sistemas de RH e outras aplicações corporativas, apoiando a governança, a rastreabilidade e a auditoria de acessos. SoD e RBAC.
  
 **Cloud & Virtualização:** AWS, Azure, VMware vSphere, Hyper-V, KVM
  
